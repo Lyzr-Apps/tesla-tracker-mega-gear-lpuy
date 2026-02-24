@@ -1,0 +1,30 @@
+{
+  "agent_name": "TESLA Analysis Agent",
+  "agent_id": "699d8877e072a8ecab79ad87",
+  "description": "Fetches real-time TSLA price movement data via web search, composes a concise snapshot with key numbers and one-line summary, and emails the analysis to the configured recipient",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "current_price": "string",
+    "price_change": "string",
+    "price_change_percent": "string",
+    "day_high": "string",
+    "day_low": "string",
+    "volume": "string",
+    "summary": "string",
+    "email_sent": "boolean",
+    "timestamp": "string"
+  },
+  "example_response": {
+    "current_price": "Current TSLA stock price",
+    "price_change": "Price change in dollars",
+    "price_change_percent": "Price change percentage",
+    "day_high": "Day's high price",
+    "day_low": "Day's low price",
+    "volume": "Trading volume",
+    "summary": "One-line AI summary of price movement",
+    "email_sent": false,
+    "timestamp": "ISO timestamp of the analysis"
+  }
+}

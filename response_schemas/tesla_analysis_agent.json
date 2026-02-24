@@ -1,0 +1,18 @@
+{
+  "agent_name": "TESLA Analysis Agent",
+  "agent_id": "699d8877e072a8ecab79ad87",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "current_price": "string",
+    "price_change": "string",
+    "price_change_percent": "string",
+    "day_high": "string",
+    "day_low": "string",
+    "volume": "string",
+    "summary": "string",
+    "email_sent": "boolean",
+    "timestamp": "string"
+  }
+}

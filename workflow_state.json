@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "tesla_analysis_agent": {
+      "agent_id": "699d8877e072a8ecab79ad87",
+      "name": "TESLA Analysis Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "has_schedule": true,
+      "schedule_id": "699d887e399dfadeac39045a",
+      "schedule_cron": "*/10 * * * *",
+      "schedule_timezone": "America/New_York",
+      "schedule_is_active": false,
+      "schedule_message": "Fetch the latest TESLA (TSLA) stock price data and send an analysis snapshot email to the configured recipient. Include current price, price change ($ and %), day high, day low, volume, and a one-line summary."
+    }
+  }
+}

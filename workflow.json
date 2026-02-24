@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query / Scheduled Trigger",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "tesla_analysis_agent",
+      "type": "Agent",
+      "label": "TESLA Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "scheduler_node",
+      "type": "Conditional",
+      "label": "Scheduled: Every 10 minutes",
+      "nodeCategory": "conditional"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Output + Email",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "tesla_analysis_agent"
+    },
+    {
+      "source": "scheduler_node",
+      "target": "tesla_analysis_agent"
+    },
+    {
+      "source": "tesla_analysis_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "tesla_analysis_agent": {
+      "id": "699d8877e072a8ecab79ad87",
+      "name": "TESLA Analysis Agent",
+      "type": "single",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  }
+}
